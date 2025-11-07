@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Envs
+.venv/
+venv/
+env/
+ENV/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# Jupyter remnants
+.ipynb_checkpoints/
+
+# Data/artifacts
+data/*
+!data/.gitkeep
+models/
+outputs/
+
+# OS
+.DS_Store
+Thumbs.db

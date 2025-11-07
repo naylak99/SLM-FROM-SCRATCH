@@ -1,0 +1,17 @@
+# Core utilities
+nbformat>=5.10.0
+numpy>=1.26.0
+pandas>=2.1.0
+tqdm>=4.66.0
+
+# PyTorch/LLM stack (uncomment if your code requires)
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.44.0
+datasets>=2.20.0
+sentencepiece>=0.2.0
+accelerate>=0.31.0
+evaluate>=0.4.2
+peft>=0.12.0
+tiktoken>=0.7.0
+matplotlib
